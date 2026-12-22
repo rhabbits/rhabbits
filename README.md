@@ -1,19 +1,19 @@
 <div align="center">
-hey if you're associated, or have interacted with this dioda. (@lamptrix) please
+hai if you're associated, or have interacted with this dioda. (@lamptrix)
  
-be aware that he's a horrible being, having abused my friend for 2 years.
+on github, (@iamptrix) on X. you should know he's a horrible person.
+<div align="center">
+
+<div align="center">
+he's mentally abused my bestfriend for almost two years. block me and do not
+ 
+interact with me if you're aware of his wrongdoings and still decide to side with him.
 <div align="center">
  
 <div align="center">
-if you still support, or side with him. even after knowing what he did,
- 
-block me and do not interact. siding with an abuser is disgusting behavior.
-<div align="center">
- 
-<div align="center">
-do not forget the bluudud person, i'm pretty sure they're the same person
- 
-that lamptrix cheated on my friend with. willingly dating an abuser.
+i assume the bluudud is the same person that lamptrix cheated on my bff with,
+
+if you are associated with this person aswell. the same dni above applies.
 <div align="center">
  
 <div align="center">
@@ -38,7 +38,7 @@ that lamptrix cheated on my friend with. willingly dating an abuser.
 <div align="center">
 mainly in the MCYT or Dandy's world area
 
-do not copy or take inspo⠀꒱꒱⠀c+h freely ☁︎𓈒
+do not copy or take inspo⠀꒱꒱⠀c+h freely 𓈒
 <div align="center">
 
 <div align="center">
